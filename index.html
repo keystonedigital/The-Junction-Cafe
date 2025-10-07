@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Junction Cafe - Magical Dining in Clonmel, Ireland</title>
+    <meta name="description" content="Step into a magical world at The Junction Cafe in Clonmel. Experience Harry Potter themed dining with exceptional food, live music, and enchanting atmosphere." />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Magic+School+One&family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- Magical Particles Background -->
+    <div class="magic-particles" id="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container container">
+            <div class="nav__brand">
+                <img src="images/junctionLogo1.png" alt="The Junction Cafe Logo" class="nav__logo" />
+                <span class="nav__title">The Junction Cafe</span>
+            </div>
+            
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                <li class="nav__item"><a href="#menu" class="nav__link">Menu</a></li>
+                <li class="nav__item"><a href="#reviews" class="nav__link">Reviews</a></li>
+                <li class="nav__item"><a href="#location" class="nav__link">Location</a></li>
+            </ul>
+
+            <div class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero__content container">
+            <h1 class="hero__title animated-text">Welcome to The Junction Cafe</h1>
+            <p class="hero__subtitle subtitle-text">Experience unique themed dining in the heart of Clonmel</p>
+            <p class="hero__description">From Harry Potter magic to musical themes, enjoy delicious food in our one-of-a-kind atmospheric cafe with live music, full bar, and extensive gluten-free options.</p>
+            <div class="hero__buttons">
+                <a href="#menu" class="btn btn--primary">View Menu</a>
+                <a href="#location" class="btn btn--outline">Visit Us</a>
+            </div>
+        </div>
+        <div class="hero__image">
+            <img src="images/junctionFront.png" alt="The Junction Cafe exterior" />
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section__header">
+                <h2 class="section__title">About The Junction Cafe</h2>
+                <p class="section__subtitle">A unique themed dining experience in Clonmel</p>
+            </div>
+            <div class="about__content">
+                <div class="about__text">
+                    <h3>Themed Atmosphere Like No Other</h3>
+                    <p>Step into a world where every corner tells a story. Our cafe features distinct themed areas including a magical Harry Potter section, vibrant music-themed spaces, and an enchanting jungle area. Each space is carefully designed to transport you to a different world while you enjoy exceptional food and drinks.</p>
+                    
+                    <h3>More Than Just a Cafe</h3>
+                    <p>We're a licensed establishment offering everything from hearty breakfasts to elegant evening dining. With live music events, full bar service, and an extensive menu catering to all dietary needs, we're the perfect destination for any occasion in Clonmel.</p>
+                    
+                    <div class="about__highlights">
+                        <div class="highlight"><strong>Est. Location:</strong> Heart of Clonmel town center</div>
+                        <div class="highlight"><strong>Specialty:</strong> Themed dining experiences</div>
+                        <div class="highlight"><strong>Perfect For:</strong> Families, students, tourists, special occasions</div>
+                    </div>
+                </div>
+                <div class="about__image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1758052933/pplx_project_search_images/48d46d678d0c324555c982b887a424ebefd6553d.png" alt="Interior of The Junction Cafe" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section__header section__header--centered">
+                <h2 class="section__title">Our Menu</h2>
+                <p class="section__subtitle">Fresh, delicious food with options for everyone</p>
+            </div>
+
+            <div class="menu__tabs menu__tabs--centered" role="tablist" aria-label="Menu categories">
+                <button class="menu__tab active" data-category="starters" role="tab" aria-selected="true" tabindex="0">Starters</button>
+                <button class="menu__tab" data-category="mains" role="tab" aria-selected="false" tabindex="-1">Mains</button>
+                <button class="menu__tab" data-category="burgers" role="tab" aria-selected="false" tabindex="-1">Burgers</button>
+                <button class="menu__tab" data-category="pasta" role="tab" aria-selected="false" tabindex="-1">Pasta</button>
+                <button class="menu__tab" data-category="salads" role="tab" aria-selected="false" tabindex="-1">Salads</button>
+                <button class="menu__tab" data-category="beverages" role="tab" aria-selected="false" tabindex="-1">Beverages</button>
+                <button class="menu__tab" data-category="desserts" role="tab" aria-selected="false" tabindex="-1">Desserts</button>
+            </div>
+
+            <div class="menu__content menu__content--centered" id="menu-content" role="tabpanel">
+                <!-- Menu items inserted by JavaScript -->
+            </div>
+
+            <div class="menu__note">
+                <p><strong>Dietary Options:</strong> We offer extensive vegetarian, vegan, and gluten-free options. Our dedicated fryer ensures safe gluten-free preparation. Please inform staff of any allergies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+<section id="gallery" class="gallery">
+    <div class="container">
+        <div class="section__header section__header--centered">
+            <h2 class="section__title">Gallery</h2>
+            <p class="section__subtitle">Experience the magic through our photos</p>
+        </div>
+        <div class="gallery__grid">
+            <div class="gallery__item">
+                <img src="images/building.jpg" alt="Harry Potter themed section" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/menu.jpg" alt="Live music night at The Junction Cafe" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/inside.jpg" alt="The Junction Cafe bar area" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/food.webp" alt="Jungle themed seating area" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/food1.webp" alt="Delicious food served" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/food2.webp" alt="Exterior view of The Junction Cafe" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/food3.webp" alt="Exterior view of The Junction Cafe" />
+            </div>
+            <div class="gallery__item">
+                <img src="images/food4.webp" alt="Exterior view of The Junction Cafe" />
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <section id="reviews" class="reviews split-reviews">
+  <div class="reviews__left">
+    <div class="section__header">
+      <h2 class="section__title">Customer Reviews</h2>
+      <p class="section__subtitle">See what our guests have to say!</p>
+    </div>
+    <div class="reviews__list" id="reviews-list" tabindex="0" role="region" aria-label="Customer reviews list">
+      <!-- Reviews cards inserted by JavaScript -->
+    </div>
+  </div>
+  <div class="reviews__right">
+    <div class="reviews__form-container">
+      <h3 class="form__title">Leave a Review</h3>
+      <form id="review-form" autocomplete="off">
+        <label for="review-author">Name</label>
+        <input type="text" id="review-author" name="author" required />
+
+        <label for="review-rating">Rating</label>
+        <select id="review-rating" name="rating" required>
+          <option value="">Select rating</option>
+          <option value="5">5 Stars</option>
+          <option value="4">4 Stars</option>
+          <option value="3">3 Stars</option>
+          <option value="2">2 Stars</option>
+          <option value="1">1 Star</option>
+        </select>
+
+        <label for="review-text">Your Review</label>
+        <textarea id="review-text" name="text" rows="3" required></textarea>
+
+        <button type="submit" class="btn btn--primary">Post Review</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Location Section -->
+            <section id="location" class="location" aria-labelledby="location-title">
+            <div class="container">
+                <h2 id="location-title" class="section-title">Visit Us</h2>
+                <div class="location__content">
+                    <div class="location__info">
+                        <div class="location__details">
+                            <h3>Address</h3>
+                            <p>51 Parnell Street<br>Clonmel E91 N9V0<br>Ireland</p>
+                            
+                            <h3>Phone</h3>
+                            <p><a href="tel:+353526178681">+353 52 617 8681</a></p>
+
+                            <h3>Opening Hours</h3>
+                            <div class="hours">
+                                <div class="hours__day">
+                                    <span>Monday - Thursday</span>
+                                    <span>9:00 - 18:00</span>
+                                </div>
+                                <div class="hours__day hours__day--extended">
+                                    <span>Friday</span>
+                                    <span>9:00 - 20:00</span>
+                                </div>
+                                <div class="hours__day">
+                                    <span>Saturday</span>
+                                    <span>9:00 - 18:00</span>
+                                </div>
+                                <div class="hours__day">
+                                    <span>Sunday</span>
+                                    <span>10:00 - 18:00</span>
+                                </div>
+                            </div>
+
+                            <div class="location__actions">
+                                <a href="https://maps.google.com/?q=51+Parnell+Street,+Clonmel,+Ireland" target="_blank" rel="noopener" class="btn btn--primary">Get Directions</a>
+                                <a href="tel:+353526178681" class="btn btn--outline">Call Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location__map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2445.123!2d-7.7037!3d52.3542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4844299999999999%3A0x9999999999999999!2s51%20Parnell%20St%2C%20Clonmel%2C%20Co.%20Tipperary%2C%20Ireland!5e0!3m2!1sen!2sie!4v1234567890123"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="The Junction CafÃ© location on Google Maps">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__section footer__info">
+                <h3>The Junction Cafe</h3>
+                <p>Experience unique themed dining in the heart of Clonmel, Ireland. From magical Harry Potter areas to vibrant music themes, every visit is an adventure.</p>
+                <p>© 2025 The Junction Cafe. All rights reserved.</p>
+            </div>
+            <div class="footer__section footer__links">
+                <h4>Quick Links</h4>
+                    <p></p><a href="#menu">Menu</a></p>
+                    <p></p><a href="#reviews">Reviews</a></p>
+                    <p></p><a href="#location">Location</a></p>
+            </div>
+            <div class="footer__section footer__contact">
+                <h4>Contact Info</h4>
+                <p>51 Parnell Street, Clonmel<br/>Co. Tipperary, Ireland</p>
+                <p>Phone: +353 52 617 8681</p>
+                <p>Email: <a href="mailto:info@thejunctioncafe.ie">info@thejunctioncafe.ie</a></p>
+            </div>
+            <div class="footer__section footer__social">
+                <h4>Follow Us</h4>
+                <a href="https://www.instagram.com/thejunctioncafeclonmel" target="_blank" rel="noopener noreferrer">Instagram</a> |
+                <a href="https://www.tiktok.com/@thejunctioncafeclonmel" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <p class="hashtags">#thejunctioncafeclonmel #thejunction934</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
