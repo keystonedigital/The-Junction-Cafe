@@ -6,6 +6,13 @@
   --color-stone-gray: #717679;
   --color-ivory-parchment: #EFEEE9;
 
+    /* Additional grey tones */
+  --color-light-gray: #D3D3D3;
+  --color-silver-gray: #B0B0B0;
+  --color-medium-gray: #888888;
+  --color-slate-gray: #555555;
+  --color-dark-gray: #2E2E2E;
+
   --font-primary: 'Magic School One', serif;
   --font-secondary: 'Cinzel', serif;
   --font-body: 'Inter', sans-serif;
@@ -52,13 +59,10 @@ body {
   padding: 0.8rem 1rem;
 }
 
-.nav__brand {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  font-family: var(--font-primary);
-  font-size: 1.6rem;
-  font-weight: 700;
+.nav__brand img {
+  width: 220px;        /* Adjust as needed, typically 32-48px for navbars */
+  height: 50px;
+  margin-right: 0.5rem;  /* Keeps appropriate spacing from the text */
 }
 
 .nav__logo {
@@ -77,9 +81,6 @@ body {
   gap: 1.2rem;
 }
 
-.nav__item {
-    
-}
 
 .nav__link {
   color: var(--color-ivory-parchment);
@@ -202,8 +203,8 @@ body {
 
 /* About Section */
 .about {
+  position: relative;
   padding: 4rem 1rem 6rem;
-  background-color: var(--color-ivory-parchment);
   color: var(--color-charcoal-black);
 }
 
