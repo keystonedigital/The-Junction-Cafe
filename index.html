@@ -7,8 +7,11 @@
     <meta name="description" content="Step into a magical world at The Junction Cafe in Clonmel. Experience Harry Potter themed dining with exceptional food, live music, and enchanting atmosphere." />
     <link rel="stylesheet" href="style.css" />
     <link href="https://fonts.googleapis.com/css2?family=Magic+School+One&family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Pacifico&display=swap" rel="stylesheet">
 </head>
 <body>
+
+    <div id="site1">
     <!-- Magical Particles Background -->
     <div class="magic-particles" id="particles"></div>
     
@@ -16,15 +19,13 @@
     <nav class="nav" id="navbar">
         <div class="nav__container container">
             <div class="nav__brand">
-                <img src="images/junctionLogo.png" alt="The Junction Cafe Logo" class="nav__logo" />
+                <img src="images/junctionLogo.png" alt="The Junction Cafe Logo" id="logoToggle"/>
             </div>
-            
             <ul class="nav__menu" id="nav-menu">
-                <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
-                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
                 <li class="nav__item"><a href="#menu" class="nav__link">Menu</a></li>
+                <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
                 <li class="nav__item"><a href="#reviews" class="nav__link">Reviews</a></li>
-                <li class="nav__item"><a href="#location" class="nav__link">Location</a></li>
+                <li class="nav__item"><a href="#location" class="nav__link">Find Us</a></li>
             </ul>
 
             <div class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" role="button" tabindex="0">
@@ -36,16 +37,11 @@
     <!-- Hero -->
     <section id="home" class="hero">
         <div class="hero__content container">
-            <h1 class="hero__title animated-text">Welcome to The Junction Cafe</h1>
-            <p class="hero__subtitle subtitle-text">Experience unique themed dining in the heart of Clonmel</p>
-            <p class="hero__description">From Harry Potter magic to musical themes, enjoy delicious food in our one-of-a-kind atmospheric cafe with live music, full bar, and extensive gluten-free options.</p>
+            <h1 class="hero__title animated-text">Welcome to</h1>
+            <p class="paragraph0">The Junction Café</p>
             <div class="hero__buttons">
-                <a href="#menu" class="btn btn--primary">View Menu</a>
-                <a href="#location" class="btn btn--outline">Visit Us</a>
+                <a href="#menu" class="btn btn--primary">Explore Our Menu</a>
             </div>
-        </div>
-        <div class="hero__image">
-            <img src="images/junctionFront.png" alt="The Junction Cafe exterior" />
         </div>
     </section>
 
@@ -263,6 +259,59 @@
             </div>
         </div>
     </footer>
+    </div>
+
+        <!-- Site Version 2: The Gelato Bar (Example of second site) -->
+         <div id="site2">
+    <div id="site-gelato" class="site-container" style="display: none;">
+        <div class="magic-particles" id="particles"></div>
+        
+        <nav class="nav" id="navbar">
+            <div class="nav__container container">
+                <div class="nav__brand">
+                    <img src="images/generated-images-removebg-preview.png" alt="The Gelato Bar Logo" class="nav__logo" id="logoToggle2" />
+                </div>
+                <ul class="nav__menu" id="nav-menu">
+                    <li class="nav__item"><a href="#gelato-menu" class="nav__link">Gelato</a></li>
+                    <li class="nav__item"><a href="#about-gelato" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#reviews-gelato" class="nav__link">Reviews</a></li>
+                    <li class="nav__item"><a href="#location" class="nav__link">Find Us</a></li>
+                </ul>
+
+                <div class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" role="button" tabindex="0">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+
+        <section id="home-gelato" class="hero">
+            <div class="hero__content container">
+                <h1 class="hero__title animated-text">Welcome to</h1>
+                <p class="paragraph0">The Gelato Bar</p>
+                <div class="hero__buttons">
+                    <a href="#gelato-menu" class="btn btn--primary">Explore Gelato Flavors</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-gelato" class="about">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">About The Gelato Bar</h2>
+                    <p class="section__subtitle">Artisan gelato made fresh daily</p>
+                </div>
+                <div class="about__content">
+                    <div class="about__text">
+                        <h3>Authentic Italian Gelato</h3>
+                        <p>Our gelato is made using traditional Italian methods with locally sourced ingredients. Each batch is crafted daily to ensure the freshest, most authentic taste experience.</p>
+                        
+                        <h3>Seasonal Flavors</h3>
+                        <p>We rotate our flavors seasonally, featuring summer berries, autumn spices, winter chocolates, and spring fruits. Our signature flavors like Pistachio Siciliano and Stracciatella are available year-round.</p>
+                    </div>
+                    <div class="about__image">
+                        <img src="images/gelato.jpg" alt="Artisan gelato at The Gelato Bar" />
+                    </div>
+                    </div>
 
     <script src="app.js"></script>
 </body>

@@ -1,3 +1,26 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const logo = document.getElementById("logoToggle");
+    const logo2 = document.getElementById("logoToggle2");
+
+    const site1 = document.getElementById("site1");
+    const site2 = document.getElementById("site2");
+
+    function toggleSites() {
+        if (site1.style.display === "none") {
+            site1.style.display = "block";
+            site2.style.display = "none";
+        } else {
+            site1.style.display = "none";
+            site2.style.display = "block";
+        }
+    }
+
+    logo.addEventListener("click", toggleSites);
+    logo2.addEventListener("click", toggleSites);
+});
+
+
+
 /* Toggle Navigation for Mobile */
 const navToggle = document.getElementById('nav-toggle');
 const navMenu = document.getElementById('nav-menu');

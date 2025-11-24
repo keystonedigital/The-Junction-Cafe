@@ -6,6 +6,15 @@
   --color-stone-gray: #717679;
   --color-ivory-parchment: #EFEEE9;
 
+  --color-deep-black: #000000;
+  --color-soft-black: #181818;
+  --color-coal-black: #212121;
+  --color-charcoal-black: #1a1a1a;
+  --color-dark-gray: #2c2c2c;
+  --color-mid-gray: #444444;
+  --color-silver-gray: #b0b0b0;
+  --color-ivory-light: #EAEAEA;
+
     /* Additional grey tones */
   --color-light-gray: #D3D3D3;
   --color-silver-gray: #B0B0B0;
@@ -29,8 +38,8 @@
 
 body {
   font-family: var(--font-body);
-  background-color: var(--color-ivory-parchment);
-  color: var(--color-charcoal-black);
+  background-color: var(--color-coal-black);
+  color: var(--color-ivory-light);
   line-height: 1.6;
   scroll-behavior: smooth;
 }
@@ -46,8 +55,8 @@ body {
   position: fixed;
   top: 0;
   width: 100%;
-  background-color: var(--color-gryffindor-red);
-  color: var(--color-ivory-parchment);
+  background-color: var(--color-deep-black);
+  color: var(--color-ivory-light);
   z-index: 100;
   box-shadow: 0 2px 8px rgba(0,0,0,0.7);
 }
@@ -59,15 +68,23 @@ body {
   padding: 0.8rem 1rem;
 }
 
+.hero__image {
+  display: block;
+  margin: 8px auto 0; /* Add margin-top to put space below the heading */ 
+  max-width: 100%; /* Responsive */
+  height: auto;
+}
+
+
 .nav__brand img {
-  width: 220px;        /* Adjust as needed, typically 32-48px for navbars */
-  height: 50px;
+  width: 300px;        /* Adjust as needed, typically 32-48px for navbars */
+  height: 70px;
   margin-right: 0.5rem;  /* Keeps appropriate spacing from the text */
 }
 
 .nav__logo {
   height: 220px;
-  width: 55px;
+  width: 45px;
 }
 
 .nav__title {
@@ -83,19 +100,20 @@ body {
 
 
 .nav__link {
-  color: var(--color-ivory-parchment);
+  color: var(--color-ivory-light);
   text-decoration: none;
   font-weight: 600;
   font-family: var(--font-secondary);
   padding: 0.6rem 0.8rem;
   border-radius: 4px;
+  background-color: var(--color-deep-black);
   transition: background-color var(--transition-speed);
 }
 
 .nav__link:hover,
 .nav__link:focus {
   background-color: var(--color-wizard-gold);
-  color: var(--color-gryffindor-red);
+  color: var(--color-deep-black);
   outline: none;
 }
 
@@ -109,7 +127,7 @@ body {
 .nav__toggle span {
   height: 3px;
   width: 25px;
-  background-color: var(--color-ivory-parchment);
+  background-color: var(--color-ivory-light);
   border-radius: 2px;
 }
 
@@ -119,11 +137,23 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 6rem 1rem 3rem; /* To account for fixed nav */
-  background: radial-gradient(circle at center, var(--color-wizard-gold), var(--color-gryffindor-red));
+  background: radial-gradient(circle at center, var(--color-mid-gray), var(--color-gryffindor-red));
   color: var(--color-ivory-parchment);
   min-height: 70vh;
   position: relative;
   overflow: hidden;
+}
+
+.hero {
+  background-image: url("images/junctionFront.png");
+  background-size: 1350px 1100px;         /* Makes it fill the section */
+  background-position: center;    /* Centers the image */
+  background-repeat: no-repeat;   /* Prevents tiling */
+  color: white;                   /* Adjusts text for visibility */
+  position: relative;             /* Keeps it layered properly */
+  min-height: 100vh;              /* Full screen height */
+  display: flex;
+  align-items: center;            /* Vertically center content */
 }
 
 .hero__content {
@@ -132,7 +162,9 @@ body {
 }
 
 .animated-text {
-  font-family: var(--font-primary);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-left: 70px;
+  margin-top: 40px;
   font-size: 3rem;
   line-height: 1.2;
   margin-bottom: 1rem;
@@ -164,31 +196,32 @@ body {
   font-weight: 600;
   cursor: pointer;
   transition: background-color var(--transition-speed);
-  font-family: var(--font-secondary);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 100px;
 }
 
 .btn--primary {
-  background-color: var(--color-wizard-gold);
-  color: var(--color-gryffindor-red);
+  background-color: var(--color-slate-gray);
+  color: var(--color-deep-black);
   border: none;
 }
 
 .btn--primary:hover,
 .btn--primary:focus {
   background-color: var(--color-ivory-parchment);
-  color: var(--color-gryffindor-red);
+  color: var(--color-deep-black);
   outline: none;
 }
 
 .btn--outline {
   background: transparent;
-  border: 2px solid var(--color-ivory-parchment);
+  border: 2px solid var(--color-deep-black);
   color: var(--color-ivory-parchment);
 }
 
 .btn--outline:hover,
 .btn--outline:focus {
-  background-color: var(--color-ivory-parchment);
+  background-color: var(--color-deep-black);
   color: var(--color-gryffindor-red);
   outline: none;
 }
@@ -199,6 +232,13 @@ body {
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.4);
   user-select: none;
+}
+
+.paragraph0 {
+  margin-bottom: 50px;
+  font-size: 50px;
+  font-family: 'Pacifico', cursive;
+   animation: magicalTextReveal 3s forwards;
 }
 
 /* About Section */
